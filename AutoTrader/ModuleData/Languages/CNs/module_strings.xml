@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <!-- 简体中文翻译：gdliu（悠悠小墨）原译；2026 更新：lockyman1101 -->
+  <tags>
+    <tag language="简体中文" />
+  </tags>
+  <strings>
+    <string id="ATStartup01" text="感谢使用 AutoTrader！按 &lt;ALT + A" />
+    <string id="ATStartup02" text="&gt; 打开设置菜单" />
+    <string id="ATVersionMismatch01" text="你正在使用适用于 " />
+    <string id="ATVersionMismatch02" text=" 的 AutoTrader，而当前游戏版本为 " />
+    <string id="ATVersionMismatch03" text="。如遇问题，请前往模组页面查找适配版本。" />
+    <!---->
+    <string id="ATTrade" text="自动交易" />
+    <string id="ATCaravan" text="我想看看你的货物。（自动交易）" />
+    <!---->
+    <string id="ATConfig" text="自动交易选项" />
+    <string id="ATOptions" text="自动交易配置" />
+    <string id="ATLockHint" text="锁定物品可防止其被卖出。" />
+    <string id="ATPresets" text="预设" />
+    <string id="ATPreDefault" text="默认" />
+    <string id="ATPreSeller" text="出售战利品" />
+    <string id="ATPreGlobal" text="全图贸易" />
+    <string id="ATPreLocal" text="本地贸易" />
+    <!---->
+    <string id="ATHeaderBase" text="基础选项" />
+    <string id="ATHeaderCustom" text="偏好设置" />
+    <string id="ATHeaderSpecial" text="特殊选项" />
+    <string id="ATHeaderTrade" text="买入 / 卖出选项" />
+    <!---->
+    <string id="ATShowAdvanced" text="显示高级设置" />
+    <string id="ATSimpleAI" text="按红绿价格交易（贸易传闻越多越准）" />
+    <string id="ATWeightedRadius" text="按距离加权计算平均价格" />
+    <string id="ATBuyThreshold" text="低于平均价格的 % 时买入" />
+    <string id="ATSellThreshold" text="高于平均价格的 % 时卖出" />
+    <string id="ATMaxCapacity" text="同种货物最多占用 % 载重" />
+    <string id="ATUseMaxFleetCapacity" text="使用舰队载重替代物品栏载重" />
+    <string id="ATKeepGrainsMin" text="谷物最少保留量" />
+    <string id="ATKeepGrainsMax" text="谷物最多保留量" />
+    <string id="ATKeepConsumablesMin" text="其他食物最少保留量" />
+    <string id="ATKeepConsumablesMax" text="其他食物最多保留量" />
+    <string id="ATUseInventorySpace" text="自动交易最多使用 % 载重" />
+    <string id="ATKeepWages" text="保留 X 天部队工资所需的第纳尔" />
+    <string id="ATSearchRadius" text="平均价格搜索半径" />
+    <string id="ATWeaponsArmorTier" text="卖出 X 阶及以下的武器和护甲" />
+    <!---->
+    <string id="ATAltAT" text="使用热键 &lt;Alt + A + T&gt; 代替 &lt;Alt + A&gt;" />
+    <string id="ATJunkCattle" text="始终卖出全部牲畜" />
+    <string id="ATSellSmithing" text="卖出木炭和金属锭" />
+    <string id="ATKeepSmelting" text="保留可熔炼武器" />
+    <string id="ATResupplyHardwood" text="补充硬木至“其他食物最少保留量”" />
+    <string id="ATResupply" text="补充谷物和其他食物至最少保留量" />
+    <!---->
+    <string id="ATTradeHorses" text="交易马匹（仅买入驮畜）" />
+    <string id="ATTradeWeapons" text="交易武器（卖出 X 阶及以下）" />
+    <string id="ATTradeArmor" text="交易护甲（卖出 X 阶及以下）" />
+    <string id="ATTradeGoods" text="交易货物" />
+    <string id="ATTradeConsumables" text="交易食物" />
+    <string id="ATTradeLivestock" text="交易牲畜（可能导致移速惩罚）" />
+    <!---->
+    <string id="ATAll" text="全部" />
+    <string id="ATInf" text="无限" />
+    <!---->
+    <string id="ATBuy" text="买入" />
+    <string id="ATSell" text="卖出" />
+    <string id="ATDefault" text="默认：" />
+    <string id="ATDone" text="完成" />
+    <string id="ATCancel" text="取消" />
+    <!---->
+    <string id="ATNoFleet" text="大人！您的商人们不知所措了，您特意吩咐他们把货物装上船只，可我们并没有舰队！我已命他们先装上货车，但您或许该重新考虑一下命令。" />
+    <string id="ATNoInventorySpace" text="大人！我们的物品栏再也装不下更多货物了！" />
+    <string id="ATNoFleetSpace" text="大人！我们的舰队再也装不下更多货物了！请记住，我们还得为畜群留出空间。" />
+  </strings>
+</base>
